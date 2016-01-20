@@ -1,0 +1,1 @@
+<img src=lol.png onerror=prompt("xss") />[<img src=lol.png onerror=prompt("xss") />](<img src=lol.png onerror=prompt("xss") />)
